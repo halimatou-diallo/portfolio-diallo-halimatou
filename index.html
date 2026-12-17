@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de [Ton Nom] – [Ton métier]">
+  <title>DIALLO HALIMATOU| Portfolio</title>
+  <!-- Polices : Playfair Display (titres), DM Sans (texte), Caveat (touches manuscrites) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#accueil" class="logo">DIALLO Halimatou</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#cv">Mon CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ ACCUEIL (HERO) ============ -->
+    <section id="accueil" class="hero">
+      <!-- Photo décentrée en haut à gauche -->
+      <div class="hero__image">
+        <img src="images\photo-fond-blanc.jpeg" alt="Photo de [DIALLO HALIMATOU]">
+      </div>
+      <div class="hero__text">
+        <p class="hero__greeting">Bonjour, je suis</p>
+        <h1 class="hero__title">DIALLO Halimatou</h1>
+        <p class="hero__subtitle"> étudiante en Licence 3 Informatique à l'Université Nangui Abrogoua.</p>
+        <p class="hero__desc">Étudiante en Licence 3 Informatique à l’Université Nangui Abrogoua. Je construis progressivement mes compétences et je m’intéresse à la création de solutions numériques utiles.</p>
+        <div class="hero__buttons">
+          <a href="#projets" class="btn btn--primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn--outline">Me contacter</a>
+        </div>
+      </div>
+      <a href="#a-propos" class="hero__scroll" aria-label="Descendre">Découvrir ↓</a>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="a-propos" class="section">
+      <div class="container">
+        <h2 class="section__title">À propos</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>Je suis une étudiante en informatique motivée par la logique, la résolution de problèmes et la découverte des technologies.</p>
+            <p>Mon parcours universitaire me permet de développer mes bases en informatique et en raisonnement scientifique. Je souhaite continuer à pratiquer, approfondir mes connaissances et apprendre à transformer une idée en solution concrète.</p>
+            <P>Ce portfolio évoluera au fil de ma formation : j’y ajouterai mes exercices, mes réalisations et les projets que je développerai. </p>
+          </div>
+          
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section id="competences" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Compétences</h2>
+        <div class="skills">
+
+          <div class="skills__group">
+            <h3>programmation</h3>
+            <ul class="tags">
+              <li>HTML - Bases</li>
+              <li>CSS - Bases</li>
+              <li>algorithmique</li>
+               <li>python - debutant</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3> logiciels</h3>
+            <ul class="tags">
+              <li>CISCO PACKET TRACER</li>
+              <li>MATLAB</li>
+              <li>XAMPP</li>
+              <li>WORD</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3>Langues</h3>
+            <ul class="tags">
+              <li>Français – courant</li>
+              <li>anglais – intermediaire</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- ============ PROJETS ============ -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2 class="section__title">Projets</h2>
+        <div class="projects">
+
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Mon Portfolio</h3>
+              <p class="card__desc">Présentation de mon parcours académique, de mes compétences et de mes objectifs à travers un site web personnel.</p>
+              <ul class="tags tags--small">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Application de signalements des problèmes de quartier</h3>
+              <p class="card__desc">Projet personnel : Conception et réalisation d'une application permettant aux habitants de signaler les problèmes rencontrés dans les quartiers. Analyse des besoins, structuration de la base de données et développement de l'interface utilisateur.</p>
+              <ul class="tags tags--small">
+                <li>Projet personnel</li>
+                <li>Merise / MySQL</li>
+                <li>Django</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__body">
+              <h3 class="card__title">Plateforme web de gestion pour tontines et associations</h3>
+              <p class="card__desc">Projet de groupe : Conception et réalisation d'une plateforme web dédiée à la gestion des cotisations, de l'agenda et de l'espace membre. Travail collaboratif sur la modélisation des données et le développement des fonctionnalités clés.</p>
+              <ul class="tags tags--small">
+                <li>Projet de groupe</li>
+                <li>Développement Web</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS (EXPÉRIENCES + FORMATIONS) ============ -->
+    <section id="parcours" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Parcours</h2>
+        <div class="timeline-wrapper">
+          <div>
+            <h3 class="timeline__heading">Formations</h3>
+            <ul class="timeline">
+              <li class="timeline__item">
+                <span class="timeline__date">2026 – 2027</span>
+                <h4>LICENCE 3 Informatique –  Université Nangui Abrogoua</h4>
+                <p> formation en cours</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">2025 – 2026</span>
+                <h4>LICENCE 2 Mathematique_Informatique – université Nangui Abrogoua</h4>
+                <p>Formation en informatique et matieres scientifiques</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">2024 – 2025</span>
+                <h4>LICENCE 1 Mathematique_Informatique – université Nangui Abrogoua</h4>
+                <p>Formation en Algorithmique et matieres scientifiques</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">2023– 2024</span>
+                <h4>BACCALAUREAT série D – LYCEE MAMIE  FATAI</h4>
+                <p>Formation en informatique et matieres scientifiques</p>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CV ============ -->
+    <section id="cv" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Mon CV</h2>
+        <div class="cv-card">
+          <div>
+            <h3>Consulter mon parcours en détail</h3>
+            <p>Téléchargez mon CV au format PDF pour découvrir mon parcours et mes compétences.</p>
+          </div>
+          <!-- Place ton fichier CV dans ce dossier et nomme-le cv.pdf. -->
+          <a class="btn btn--primary" href="cv.pdf" download="CV-Diallo-Halimatou.pdf">Télécharger mon CV</a>
+        </div>
+      </div>
+    </section>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <div class="contact">
+
+          <div class="contact__info">
+            <p>Je suis disponible pour échanger et apprendre de nouvelles choses. </p>
+            <ul>
+              <li><strong>Email :</strong> <a href="mailto:ton@email.com">Halimatdiallo1@gmail.com</a></li>
+              <li><strong>Téléphone :</strong> +225 01 71 33 32 24 </li>
+              <li><strong>Localisation :</strong> Abidjan, cote d'ivoire</li>
+            </ul>
+          </div>
+
+          <!-- Remplace l'action par ton service de formulaire (Formspree, Netlify, etc.) -->
+         
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 DIALLO Halimatou. Tous droits réservés.</p>
+      <ul class="socials">
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#" target="_blank" rel="noopener"></a>Facebook</li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
